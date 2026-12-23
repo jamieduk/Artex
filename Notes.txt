@@ -14,12 +14,26 @@ For Everything Else
 git clone https://github.com/BaaRai/ARTEX.git
 cd ARTEX
 cp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)
+
+./get-token.sh
+
+./build.sh
+
+
+
+# Manual Method
+
 docker compose up -d --build    # builds from this checkout, starts PostgreSQL
 
 Open http://localhost:8787
 
 
+Backup Repo for this Artex App
 
+
+
+
+https://github.com/jamieduk/Artex/upload
 
 
 
