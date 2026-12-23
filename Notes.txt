@@ -1,0 +1,31 @@
+About
+ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+
+For ARM
+
+https://github.com/BaaRai/ARTEX/releases/download/v0.7.2/artex-0.7.2-linux-arm64.zip
+
+
+For Everything Else
+
+./setup.sh
+
+
+git clone https://github.com/BaaRai/ARTEX.git
+cd ARTEX
+cp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)
+docker compose up -d --build    # builds from this checkout, starts PostgreSQL
+
+Open http://localhost:8787
+
+
+
+
+
+
+
+
+
+
+
+
